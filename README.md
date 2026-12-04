@@ -13,7 +13,7 @@ conteneurisees avec Docker Compose, avec persistance des donnees.
 ## Installation
 1. Installer Docker et Docker Compose.
 2. Cloner le depot :
-   git clone <URL_DU_DEPOT>
+   git clone https://github.com/10Hamzabaccouch/todo-cloud.git
    cd todo-cloud
 3. Creer le fichier .env a partir de l'exemple :
    cp .env.example .env
